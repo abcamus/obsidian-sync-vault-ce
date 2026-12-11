@@ -1,9 +1,9 @@
 {
 	"id": "sync-vault-ce",
 	"name": "Sync Vault",
-	"version": "2.10.7",
+	"version": "2.11.0",
 	"minAppVersion": "1.10.2",
-	"description": "Professional cloud sync & VFS. Features zero-space VFS, 4K streaming, MCP AI engine, and P2P collaboration. Supports Baidu/Aliyun/Quark/WebDAV/S3.",
+	"description": "Sync your Obsidian vault with OneDrive, Baidu, Aliyun, Quark, S3 and WebDAV. Zero-space VFS, cloud video/PDF streaming, E2E encryption. Free tier.",
 	"author": "Camus Qiu",
 	"authorUrl": "https://kqiu.top",
 	"fundingUrl": "https://kqiu.top/#sv-pricing",
