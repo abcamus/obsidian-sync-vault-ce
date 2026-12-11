@@ -1,7 +1,7 @@
 {
 	"id": "sync-vault-ce",
 	"name": "Sync Vault",
-	"version": "2.11.0",
+	"version": "2.11.1",
 	"minAppVersion": "1.10.2",
 	"description": "Sync your Obsidian vault with OneDrive, Baidu, Aliyun, Quark, S3 and WebDAV. Zero-space VFS, cloud video/PDF streaming, E2E encryption. Free tier.",
 	"author": "Camus Qiu",
