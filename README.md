@@ -47,7 +47,7 @@
 
 | | Community (free) | Professional |
 |---|---|---|
-| Cloud drives | OneDrive, Aliyun, Nutstore, InfiniCloud, Tencent COS, Cloudflare R2, WebDAV, S3 | + Baidu, Quark, 115 (resource disk) |
+| Cloud drives | OneDrive, Aliyun, Nutstore, InfiniCloud, Tencent COS, Cloudflare R2, WebDAV, S3 | + Baidu, Quark, 115 (legacy resource disk) |
 | Sync | On-demand cloud browser + **14-day Auto Sync trial** | Auto and live sync |
 | Zero-space VFS | ✅ | ✅ |
 | End-to-end encryption | ✅ | ✅ |
@@ -162,7 +162,7 @@ Distributed P2P collaboration over WebRTC, with CRDT merge. [Demo](https://githu
 | Aliyun Drive | ✅ | Images, PDF, audio, video | Free tier |
 | Baidu Netdisk | ✅ | Images, PDF, audio, video | Pro |
 | Quark Drive | ✅ | Images, PDF | Pro |
-| 115 Drive | — | Images, PDF, audio, video | Pro; resource disk only |
+| 115 Drive (Legacy) | — | Images, PDF, audio, video | Pro; legacy resource disk only |
 | 123 Pan | — | — | Use the generic WebDAV provider |
 | Nutstore | ✅ | — | Free tier |
 | InfiniCloud | ✅ | — | Free tier |
@@ -171,7 +171,7 @@ Distributed P2P collaboration over WebRTC, with CRDT merge. [Demo](https://githu
 | WebDAV | ✅ | — | Free tier |
 | S3-compatible | ✅ | — | Free tier |
 
-> 115 Drive is a resource disk only (preview, playback and cloud links); it cannot be used as a sync target. 123 Pan connects through the generic WebDAV provider.
+> 115 Drive is a legacy resource disk only (preview, playback and cloud links); it cannot be used as a sync target. 123 Pan connects through the generic WebDAV provider.
 
 ## Pricing
 
