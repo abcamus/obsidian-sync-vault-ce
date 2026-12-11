@@ -89,6 +89,10 @@
 
 ### 🎬 Cloud media and documents in place
 
+<p align="center">
+  <img src="assets/demo.png" alt="Cloud video and audio playing inside Obsidian">
+</p>
+
 - Embed and play cloud video and audio directly in a note.
 - Read cloud PDFs without downloading the whole file.
 - Add timestamped annotations while watching; jump back to the exact moment from the note.
