@@ -6,22 +6,67 @@
 
 <p align="center">
   <a href="https://github.com/abcamus/obsidian-sync-vault-ce"><img src="https://img.shields.io/github/stars/abcamus/obsidian-sync-vault-ce?style=social" alt="GitHub Stars"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL3.0-green?style=flat-square" alt="License"></a>
-  <a href="https://kqiu.top"><img src="https://img.shields.io/badge/Obsidian-Plugin-purple?style=flat-square&logo=obsidian" alt="Obsidian Plugin"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Source--available-lightgrey?style=flat-square" alt="License"></a>
+  <a href="https://obsidian.md/plugins?id=sync-vault-ce"><img src="https://img.shields.io/badge/Obsidian-Plugin-purple?style=flat-square&logo=obsidian" alt="Obsidian Plugin"></a>
   <a href="https://github.com/abcamus/obsidian-sync-vault-ce/releases"><img src="https://img.shields.io/github/v/release/abcamus/obsidian-sync-vault-ce?include_prereleases&style=flat-square" alt="Latest Release"></a>
   <a href="https://github.com/abcamus/obsidian-sync-vault-ce/releases"><img src="https://img.shields.io/github/downloads/abcamus/obsidian-sync-vault-ce/total?style=flat-square" alt="Total Downloads"></a>
   <br>
-  <a href="https://kqiu.top"><img src="https://img.shields.io/badge/官网-点击访问-blue?style=flat-square" alt="访问官网"></a>
+  <a href="https://sync-vault.com/zh/"><img src="https://img.shields.io/badge/官网-sync--vault.com-blue?style=flat-square" alt="访问官网"></a>
   <a href="https://discord.com/invite/J3JdQX7WTG"><img src="https://img.shields.io/badge/Discord-加入社区-7289DA?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a>
 </p>
 
+<h3 align="center">把你的网盘变成 Obsidian 的第二块硬盘。</h3>
+
 <p align="center">
-  连接 TB 级网盘与 Obsidian AI 大脑，跨设备免本地存储轻松同步、链接一切资源。
+  笔记双向同步、本地零占用 VFS、云端视频/PDF 直接看，AI 可通过 MCP 读取原始文件。<br/>
+  为「笔记、PDF、视频本来就放在网盘里」的人而做。
 </p>
 
 <p align="center">
-  <img src="assets/demo.png" alt="Sync Vault Demo">
+  <img src="assets/hero-zero-space.png" alt="936 GB 的网盘内容，本地只占 2.1 GB">
 </p>
+
+<p align="center">
+  <a href="https://obsidian.md/plugins?id=sync-vault-ce"><strong>从 Obsidian 安装</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://sync-vault.com/zh/getting-started/">文档</a>
+  &nbsp;·&nbsp;
+  <a href="https://sync-vault.com/zh/#pricing">定价</a>
+  &nbsp;·&nbsp;
+  <a href="https://discord.com/invite/J3JdQX7WTG">Discord</a>
+</p>
+
+## 为什么选 Sync Vault？
+
+- **用你已经在付费的网盘同步。** 支持 OneDrive、S3、WebDAV、百度、阿里云、夸克等；双向同步，冲突自动合并，删除可从云端回收站恢复。
+- **让仓库保持小体积。** 零占用 VFS 本地只留一个存根，打开时才拉取文件；936 GB 的仓库可以住在 2.1 GB 的目录里。
+- **云端文件原地打开。** 笔记里直接播放网盘视频、阅读网盘 PDF、嵌入网盘图片，边看边记时间戳。
+- **让 AI 读原始文件。** 内置 MCP Server，Claude、Cursor 等 Agent 可以直接列出、搜索、读取网盘文件，不用先下载整个仓库。
+
+## 免费 vs 专业版
+
+| | 社区版（免费） | 专业版 |
+|---|---|---|
+| 云盘 | OneDrive、阿里云盘、坚果云、InfiniCloud、腾讯 COS、Cloudflare R2、WebDAV、S3 | + 百度网盘、夸克、115、123 Pan |
+| 同步 | 按需云盘浏览 + **14 天自动同步试用** | 自动 / 实时同步 |
+| 零占用 VFS | ✅ | ✅ |
+| 端到端加密 | ✅ | ✅ |
+| 图片预览 | ✅ | ✅ |
+| 音视频播放 | 60 秒试用 | 不限时 |
+| 云端 PDF 阅读 | — | ✅ |
+| MCP AI | 受限 | 全功能 |
+| P2P 协作 | — | ✅ |
+| 支持 | 社区 | 远程协助 |
+
+[查看当前定价 →](https://sync-vault.com/zh/#pricing)
+
+## 3 分钟上手
+
+1. 在 Obsidian 打开 **设置 → 第三方插件 → 浏览**，搜索 **Sync Vault**，点击 **安装** 并 **启用**。
+2. 点击左侧 ☁️ 图标，首次安装会自动弹新手引导。
+3. 选择网盘并授权，然后选 **自动模式**（14 天试用）或 **受控模式**（按需存取）。
+
+> **一个仓库只用一个同步工具。** 不要同时用 Sync Vault 和 Obsidian Sync、iCloud 或其他同步插件管同一个库。重要笔记请保留独立备份。
 
 ## 主要功能简介
 

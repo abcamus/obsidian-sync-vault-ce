@@ -6,70 +6,137 @@
 
 <p align="center">
   <a href="https://github.com/abcamus/obsidian-sync-vault-ce"><img src="https://img.shields.io/github/stars/abcamus/obsidian-sync-vault-ce?style=social" alt="GitHub Stars"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL3.0-green?style=flat-square" alt="License"></a>
-  <a href="https://kqiu.top"><img src="https://img.shields.io/badge/Obsidian-Plugin-purple?style=flat-square&logo=obsidian" alt="Obsidian Plugin"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Source--available-lightgrey?style=flat-square" alt="License"></a>
+  <a href="https://obsidian.md/plugins?id=sync-vault-ce"><img src="https://img.shields.io/badge/Obsidian-Plugin-purple?style=flat-square&logo=obsidian" alt="Obsidian Plugin"></a>
   <a href="https://github.com/abcamus/obsidian-sync-vault-ce/releases"><img src="https://img.shields.io/github/v/release/abcamus/obsidian-sync-vault-ce?include_prereleases&style=flat-square" alt="Latest Release"></a>
   <a href="https://github.com/abcamus/obsidian-sync-vault-ce/releases"><img src="https://img.shields.io/github/downloads/abcamus/obsidian-sync-vault-ce/total?style=flat-square" alt="Total Downloads"></a>
   <br>
-  <a href="https://kqiu.top"><img src="https://img.shields.io/badge/Official%20Site-Visit-blue?style=flat-square" alt="Official Site"></a>
+  <a href="https://sync-vault.com/en/"><img src="https://img.shields.io/badge/Official%20Site-sync--vault.com-blue?style=flat-square" alt="Official Site"></a>
   <a href="https://discord.com/invite/J3JdQX7WTG"><img src="https://img.shields.io/badge/Discord-Join%20Community-7289DA?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a>
 </p>
 
+<h3 align="center">Turn your cloud drive into Obsidian's second hard drive.</h3>
+
 <p align="center">
-  The missing bridge between your 10 TB cloud drive and your AI brain. Access, sync, and link everything—images, PDFs, audio, video—across devices without filling up local storage.
+  Two-way vault sync, zero-space VFS, cloud video and PDF in place, and AI-ready via MCP.<br/>
+  Built for people whose notes, PDFs and media already live in a cloud drive.
 </p>
 
 <p align="center">
-  <img src="assets/demo.png" alt="Sync Vault Demo">
+  <img src="assets/hero-zero-space.png" alt="Sync Vault keeps a 936 GB cloud drive in a 2.1 GB local vault">
 </p>
 
-## Key Features
+<p align="center">
+  <a href="https://obsidian.md/plugins?id=sync-vault-ce"><strong>Install from Obsidian</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://sync-vault.com/en/getting-started/">Docs</a>
+  &nbsp;·&nbsp;
+  <a href="https://sync-vault.com/en/#pricing">Pricing</a>
+  &nbsp;·&nbsp;
+  <a href="https://discord.com/invite/J3JdQX7WTG">Discord</a>
+</p>
 
-### 🔗 Link Notes and Cloud Resources
+## Why Sync Vault?
 
-> Generate links based on file ID and path, integrated into Obsidian notes after rendering.
+- **Sync with the drive you already pay for.** Two-way sync with OneDrive, S3, WebDAV, Baidu, Aliyun, Quark and more. Conflicts are merged; deleted files can be recovered.
+- **Keep the vault small.** Zero-space VFS leaves a tiny stub locally and fetches the file only when you open it. A 936 GB vault can live in a 2.1 GB folder.
+- **Open cloud files in place.** Play a cloud video, read a cloud PDF, or embed a cloud image directly in a note — then annotate it with timestamped notes.
+- **Let AI read the original.** The built-in MCP server lets Claude, Cursor and other agents list, search and read cloud files without downloading the vault.
 
-- `[]()` format to link cloud resources.
-- `![]()` format to embed cloud resources.
+## Free vs Pro
 
-### 🤖 MCP Server
+| | Community (free) | Professional |
+|---|---|---|
+| Cloud drives | OneDrive, Aliyun, Nutstore, InfiniCloud, Tencent COS, Cloudflare R2, WebDAV, S3 | + Baidu, Quark, 115, 123 Pan |
+| Sync | On-demand cloud browser + **14-day Auto Sync trial** | Auto and live sync |
+| Zero-space VFS | ✅ | ✅ |
+| End-to-end encryption | ✅ | ✅ |
+| Image preview | ✅ | ✅ |
+| Video / audio playback | 60-second trial | Unlimited |
+| Online PDF reading | — | ✅ |
+| MCP AI | Limited | Full |
+| P2P collaboration | — | ✅ |
+| Support | Community | Remote assistance |
 
-Built-in [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) Server, allowing LLMs / AI Agents to directly access and operate on files in your Cloud Storage.
+[Compare plans →](https://sync-vault.com/en/#pricing)
 
-- Compatible with MCP-supported clients such as Claude Code and Cursor.
-- Provides real-time context access via SSE (Server-Sent Events).
+## Install in 3 minutes
 
-#### 🛠️ MCP Tool Capabilities
+1. In Obsidian, open **Settings → Community plugins → Browse**, search for **Sync Vault**, then **Install** and **Enable**.
+2. Click the ☁️ icon in the sidebar. The first-run guide opens automatically.
+3. Pick your cloud drive, authorize it, and start with **Auto** (14-day trial) or **Controlled** (on-demand).
 
-| Tool Name | Description | Note |
+> **One sync tool per vault.** Don't run Sync Vault alongside Obsidian Sync, iCloud, or another sync plugin on the same vault. Keep an independent backup of important notes, as you would with any sync tool.
+
+## What you can do
+
+### 🔄 Multi-device sync
+
+[Bi-directional sync demo](https://github.com/user-attachments/assets/fbc8c22a-9de2-42c4-b676-753007e5e031)
+
+- Bi-directional and one-way sync; deletions and moves are detected.
+- Conflict resolution with automatic merge.
+- Deleted files can be recovered from the cloud recycle bin.
+- Ignore large files or files by regular expression.
+- Sync Obsidian plugins and themes.
+- End-to-end encryption for Markdown files.
+
+### 📂 Zero-space VFS
+
+- Enable **Space optimization (VFS)** in settings. New files appear as `.osvc` stubs (for example `test.pdf` → `test.osvc.pdf`) and take no local space.
+- Click a stub to hydrate just that file. The dashboard shows how much disk space you saved and how many stubs exist.
+- **Index cloud** and **Clean cache** are available from the dashboard; cleaning only removes local stubs.
+
+### 🎬 Cloud media and documents in place
+
+- Embed and play cloud video and audio directly in a note.
+- Read cloud PDFs without downloading the whole file.
+- Add timestamped annotations while watching; jump back to the exact moment from the note.
+- Pluggable **Connectors** add video sources the plugin doesn't ship with — write one, install it from a URL, and it loads at runtime.
+
+### 🔗 Link notes and cloud resources
+
+- Link a cloud file with `[]()` or embed it with `![]()`; the plugin renders it in place.
+- Links are based on the cloud file ID and path, so they survive local cleanups.
+
+### 🤖 MCP Server (AI agents)
+
+Built-in [Model Context Protocol](https://modelcontextprotocol.io/) server, so LLMs and agents can list, read and operate on files in your cloud storage.
+
+- Works with Claude Code, Cursor and other MCP clients.
+- Available over SSE and streamable HTTP.
+- Full tool set on Pro; a limited set on Community.
+
+| Tool | What it does | Note |
 | :--- | :--- | :--- |
-| `get_cloud_account_info` | Get cloud account and storage capacity info | |
-| `list_cloud_files` | List files and folders at a specified cloud path | |
-| `read_cloud_file` | Read cloud file content (supports streaming) | |
-| `create_cloud_file` | Create a new file or folder in the cloud | |
-| `delete_cloud_file` | Delete a cloud file or folder | |
-| `move_cloud_file` | Move a cloud file or folder | |
-| `rename_cloud_file` | Rename a cloud file or folder | |
-| `download_cloud_file` | Download a cloud file to local storage | |
-| `upload_cloud_file` | Upload a local file to the cloud | |
-| `semantic_search` | Global search based on semantics | Baidu Netdisk only |
-| `sharelink_set` | Set/Create a sharing link | Baidu Netdisk only |
-| `upload_by_url` | Upload via offline URL task | Baidu Netdisk only |
+| `get_cloud_account_info` | Account and storage capacity | |
+| `list_cloud_files` | List files and folders at a path | |
+| `read_cloud_file` | Read cloud file content (streaming) | |
+| `read_cloud_file_binary` | Read binary content (base64) | |
+| `search_cloud_files` | Fuzzy search files and folders | |
+| `create_cloud_file` | Create a file or folder | |
+| `delete_cloud_file` | Delete a file or folder | |
+| `move_cloud_file` | Move a file or folder | |
+| `rename_cloud_file` | Rename a file or folder | |
+| `download_cloud_file` | Download a cloud file locally | |
+| `upload_cloud_file` | Upload a local file | |
+| `get_ignored_files` | List ignored files and folders | |
+| `baidu_semantics_search` | Semantic search | Baidu only |
+| `baidu_sharelink_set` | Create a share link | Baidu only |
+| `baidu_upload_by_url` | Offline URL upload | Baidu only |
 
-### 💻 CLI Commands (1.13.0)
+### 💻 CLI commands
 
-Sync Vault provides Obsidian CLI commands for automation scripts and AI Agent workflows:
+Automate sync and AI workflows from the Obsidian CLI:
 
-| Command | Purpose | Common Parameters |
+| Command | Purpose | Common parameters |
 | :--- | :--- | :--- |
-| `sync-vault:help` | Show CLI command help | `help=true` |
-| `sync-vault:list` | List cloud directory files (pagination/filter/recursive) | `path` `cloud` `limit` `offset` `type` `minSize` `modifiedAfter` `recursive` |
-| `sync-vault:search` | Search cloud files (with pagination/type filter) | `query` `cloud` `limit` `offset` `path` `type` |
-| `sync-vault:read` | Read cloud file content | `path` `cloud` `maxLength` |
-| `sync-vault:info` | Get account and storage status | `cloud` |
-| `sync-vault:doctor` | Diagnose Sync Vault health status | `cloud` |
-
-Common examples:
+| `sync-vault:help` | Show help | `help=true` |
+| `sync-vault:list` | List a cloud directory | `path` `cloud` `limit` `offset` `type` `minSize` `modifiedAfter` `recursive` |
+| `sync-vault:search` | Search cloud files | `query` `cloud` `limit` `offset` `path` `type` |
+| `sync-vault:read` | Read a cloud file | `path` `cloud` `maxLength` |
+| `sync-vault:info` | Account and capacity status | `cloud` |
+| `sync-vault:doctor` | Diagnose sync health | `cloud` |
 
 ```bash
 obsidian sync-vault:list path=/ cloud=aliyun limit=100 offset=0
@@ -79,123 +146,47 @@ obsidian sync-vault:info cloud=aliyun
 obsidian sync-vault:doctor cloud=aliyun
 ```
 
-> Tip: all sub-commands support `help=true` to show command-specific usage.
+### 🤝 Collaboration
 
-### ✨ Backup
+Distributed P2P collaboration over WebRTC, with CRDT merge. [Demo](https://github.com/user-attachments/assets/85d63239-2c5c-4d73-8774-f4ea2f93f426).
 
-[Introduction](https://mp.weixin.qq.com/s/zct07eny-LcMTiYjb49k9w)
+## Supported cloud services
 
-- Easily upload data to various cloud drives.
-- Freely switch cloud vaults and backup data to multiple directories.
+| Cloud service | Backup / Sync | Preview | Notes |
+| :--- | :--- | :--- | :--- |
+| OneDrive | ✅ | Images, PDF, audio, video | Free tier |
+| Aliyun Drive | ✅ | Images, PDF, audio, video | Free tier |
+| Baidu Netdisk | ✅ | Images, PDF, audio, video | Pro |
+| Quark Drive | ✅ | Images, PDF | Pro |
+| 115 Drive | — | Images, PDF, audio, video | Pro |
+| 123 Pan | ✅ | — | Pro |
+| Nutstore | ✅ | — | Free tier |
+| InfiniCloud | ✅ | — | Free tier |
+| Tencent COS | ✅ | — | Free tier |
+| Cloudflare R2 | ✅ | — | Free tier |
+| WebDAV | ✅ | — | Free tier |
+| S3-compatible | ✅ | — | Free tier |
 
-### 🔄 Multi-device Auto Sync
+## Pricing
 
-[Baidu Netdisk Bi-directional Sync Demo](https://github.com/user-attachments/assets/fbc8c22a-9de2-42c4-b676-753007e5e031)
+- **Community:** free, including OneDrive, on-demand access, VFS, E2E encryption and a 14-day Auto Sync trial.
+- **Professional:** $4/month, or $2.7/month billed yearly, or $59 lifetime. Baidu/Quark, auto and live sync, conflict merge, full MCP, PDF reading and P2P.
+- **Lifetime:** $59 one-time.
 
-- Supports bi-directional and one-way sync, automatically identifies file deletion & move operations.
-- Automatic merge of content conflicts.
-- File deletion is recoverable.
-- Ignore large files, ignore files by name using regular expressions.
-- Sync third-party plugins and themes.
-- End-to-end encryption for Markdown files.
+[See current pricing →](https://sync-vault.com/en/#pricing)
 
-### 🤝 Collaborative Editing
+## Community
 
-Distributed collaborative editing, [Demo](https://github.com/user-attachments/assets/85d63239-2c5c-4d73-8774-f4ea2f93f426).
+- [Discord](https://discord.com/invite/J3JdQX7WTG)
+- [GitHub Discussions](https://github.com/abcamus/obsidian-sync-vault-ce/discussions)
+- [Report a bug](https://github.com/abcamus/obsidian-sync-vault-ce/issues/new?template=bug_report.md)
+- [Request a feature](https://github.com/abcamus/obsidian-sync-vault-ce/issues/new?template=feature_request.md)
 
-## 📱 Cloud Service Features
+## License
 
-| No. | Cloud Service | Supported Features |
-| :-- | :------------ | :----------------- |
-| 1 | Baidu Netdisk | Backup, Sync, Online Image Preview, Online PDF Reading, Video Playback, Audio Playback, Cloud Link |
-| 2 | OneDrive | Backup, Sync, Online Image Preview, Online PDF Reading, Audio Playback, Video Playback, Cloud Link |
-| 3 | Aliyun Drive | Backup, Sync, Online Image Preview, Online PDF Reading, Audio Playback, Video Playback, Cloud Link |
-| 4 | 115 Drive | Online Image Preview, Online PDF Reading, Audio Playback, Video Playback, Cloud Link |
-| 5 | Quark Drive | Backup, Sync, Online Image Preview, Online PDF Reading, Cloud Link |
-| 6 | Tencent COS | Backup, Sync |
-| 7 | Nutstore | Backup, Sync |
-| 8 | InfiniCloud | Backup, Sync |
-| 9 | 123 Pan | Backup, Sync |
+Source-available and proprietary. See [LICENSE](LICENSE).
 
-## ⚙️ Installation and Usage
-
-### Install from Plugin Market
-
-Search for `sync vault ce` in the plugin market, or [click here](https://obsidian.md/plugins?id=sync-vault-ce) to install quickly.
-
-### Get Started
-
-1. Click the ☁️ icon in the sidebar to open the dashboard, then find the "Beginner Guide" button in the Quick Actions card.
-2. Click the **Beginner Guide** button and follow the prompts to complete cloud drive login and sync mode settings.
-
-### Configure MCP (SSE)
-
-#### Claude Code CLI
-
-Add the following code in `.claude/mcp.json` (Note: change 3000 to the actual port):
-```json
-{
-  "mcpServers": {
-    "sync-vault-mcp": {
-      "type": "sse",
-      "url": "http://127.0.0.1:3000/sse"
-    }
-  }
-}
-```
-
-#### Claude Desktop
-
-> Since Claude Desktop only supports STDIO method to connect MCP Server, you can choose a bridge to connect Sync Vault MCP. Here you can choose sse-bridge.
-
-1. `npm install -g @mcpwizard/sse-bridge`
-2. In Claude Desktop [Settings] - [Developer], click the edit configuration button, copy and paste the following code.
-```json
-{
-  "mcpServers": {
-    "sync-vault-mcp": {
-      "command": "npx",
-      "args": [
-        "@mcpwizard/sse-bridge",
-        "http://127.0.0.1:3000/sse"
-      ]
-    }
-  }
-}
-```
-
-#### Cursor/Trae
-
-In Cursor/Trae's MCP settings, choose to manually add MCP Server (Sync Vault MCP defaults to `http://127.0.0.1:3000/sse`).
-
-```json
-{
-  "mcpServers": {
-    "sync-vault-mcp": {
-      "type": "sse",
-      "url": "http://127.0.0.1:3000/sse"
-    }
-  }
-}
-```
-
-## 🗺️ Roadmap
-
-- 🌐 More Cloud Services
-- 🏠 Collaborative Editing
-- 🎨 Better User Experience
-- ⎔ Zotero Support
-- 🤖 AI Infrastructure
-
-## 🔗 Quick Links
-- [💬 Discord](https://discord.gg/GT6B8keY)
-- [📖 Documentation](https://kqiu.top/docs/)
-- [💬 Discussions](https://github.com/abcamus/obsidian-sync-vault-ce/discussions)
-- [🐛 Report Bug](https://github.com/abcamus/obsidian-sync-vault-ce/issues/new?template=bug_report.md)
-- [✨ Request Feature](https://github.com/abcamus/obsidian-sync-vault-ce/issues/new?template=feature_request.md)
-- [🥂 Pricing](https://kqiu.top/product/sync-vault/)
-
-## ❤️ Special Thanks
+## Special thanks
 
 - [Obsidian](https://obsidian.md/)
 - [React](https://react.dev/)
