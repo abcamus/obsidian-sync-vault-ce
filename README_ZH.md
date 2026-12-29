@@ -11,7 +11,7 @@
   <a href="https://github.com/abcamus/obsidian-sync-vault-ce/releases"><img src="https://img.shields.io/github/v/release/abcamus/obsidian-sync-vault-ce?include_prereleases&style=flat-square" alt="Latest Release"></a>
   <a href="https://github.com/abcamus/obsidian-sync-vault-ce/releases"><img src="https://img.shields.io/github/downloads/abcamus/obsidian-sync-vault-ce/total?style=flat-square" alt="Total Downloads"></a>
   <br>
-  <a href="https://sync-vault.com/zh/"><img src="https://img.shields.io/badge/官网-sync--vault.com-blue?style=flat-square" alt="访问官网"></a>
+  <a href="https://sync-vault.com/zh/?utm_source=github&utm_medium=readme&utm_campaign=badge"><img src="https://img.shields.io/badge/官网-sync--vault.com-blue?style=flat-square" alt="访问官网"></a>
   <a href="https://discord.com/invite/J3JdQX7WTG"><img src="https://img.shields.io/badge/Discord-加入社区-7289DA?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a>
 </p>
 
@@ -29,9 +29,9 @@
 <p align="center">
   <a href="https://obsidian.md/plugins?id=sync-vault-ce"><strong>从 Obsidian 安装</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://sync-vault.com/zh/getting-started/">文档</a>
+  <a href="https://sync-vault.com/zh/getting-started/?utm_source=github&utm_medium=readme&utm_campaign=docs">文档</a>
   &nbsp;·&nbsp;
-  <a href="https://sync-vault.com/zh/#pricing">定价</a>
+  <a href="https://sync-vault.com/zh/#pricing?utm_source=github&utm_medium=readme&utm_campaign=pricing">定价</a>
   &nbsp;·&nbsp;
   <a href="https://discord.com/invite/J3JdQX7WTG">Discord</a>
 </p>
@@ -58,7 +58,7 @@
 | P2P 协作 | — | ✅ |
 | 支持 | 社区 | 远程协助 |
 
-[查看当前定价 →](https://sync-vault.com/zh/#pricing)
+[查看当前定价 →](https://sync-vault.com/zh/#pricing?utm_source=github&utm_medium=readme&utm_campaign=pricing)
 
 ## 3 分钟上手
 
