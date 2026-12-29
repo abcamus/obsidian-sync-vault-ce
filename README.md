@@ -11,7 +11,7 @@
   <a href="https://github.com/abcamus/obsidian-sync-vault-ce/releases"><img src="https://img.shields.io/github/v/release/abcamus/obsidian-sync-vault-ce?include_prereleases&style=flat-square" alt="Latest Release"></a>
   <a href="https://github.com/abcamus/obsidian-sync-vault-ce/releases"><img src="https://img.shields.io/github/downloads/abcamus/obsidian-sync-vault-ce/total?style=flat-square" alt="Total Downloads"></a>
   <br>
-  <a href="https://sync-vault.com/en/"><img src="https://img.shields.io/badge/Official%20Site-sync--vault.com-blue?style=flat-square" alt="Official Site"></a>
+  <a href="https://sync-vault.com/en/?utm_source=github&utm_medium=readme&utm_campaign=badge"><img src="https://img.shields.io/badge/Official%20Site-sync--vault.com-blue?style=flat-square" alt="Official Site"></a>
   <a href="https://discord.com/invite/J3JdQX7WTG"><img src="https://img.shields.io/badge/Discord-Join%20Community-7289DA?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a>
 </p>
 
@@ -29,9 +29,9 @@
 <p align="center">
   <a href="https://obsidian.md/plugins?id=sync-vault-ce"><strong>Install from Obsidian</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://sync-vault.com/en/getting-started/">Docs</a>
+  <a href="https://sync-vault.com/en/getting-started/?utm_source=github&utm_medium=readme&utm_campaign=docs">Docs</a>
   &nbsp;·&nbsp;
-  <a href="https://sync-vault.com/en/#pricing">Pricing</a>
+  <a href="https://sync-vault.com/en/#pricing?utm_source=github&utm_medium=readme&utm_campaign=pricing">Pricing</a>
   &nbsp;·&nbsp;
   <a href="https://discord.com/invite/J3JdQX7WTG">Discord</a>
 </p>
@@ -58,7 +58,7 @@
 | P2P collaboration | — | ✅ |
 | Support | Community | Remote assistance |
 
-[Compare plans →](https://sync-vault.com/en/#pricing)
+[Compare plans →](https://sync-vault.com/en/#pricing?utm_source=github&utm_medium=readme&utm_campaign=pricing)
 
 ## Install in 3 minutes
 
@@ -179,7 +179,7 @@ Distributed P2P collaboration over WebRTC, with CRDT merge. [Demo](https://githu
 - **Professional:** $4/month, or $2.7/month billed yearly, or $59 lifetime. Baidu/Quark, auto and live sync, conflict merge, full MCP, PDF reading and P2P.
 - **Lifetime:** $59 one-time.
 
-[See current pricing →](https://sync-vault.com/en/#pricing)
+[See current pricing →](https://sync-vault.com/en/#pricing?utm_source=github&utm_medium=readme&utm_campaign=pricing)
 
 ## Community
 
