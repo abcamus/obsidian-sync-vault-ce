@@ -147,7 +147,7 @@ Sync Vault 3.0 is the biggest Navigator and storage update yet. The current 3.0.
 ### 🎬 Cloud media and documents in place
 
 <p align="center">
-  <img src="assets/demo.png" alt="Cloud video and audio playing inside Obsidian">
+  <img src="assets/media-3.0.webp" alt="Sync Vault 3.0 cloud media and timestamped notes inside Obsidian" width="860">
 </p>
 
 - Embed and play cloud video and audio directly in a note.
