@@ -147,7 +147,7 @@ Sync Vault 3.0 是目前最大的一次 Navigator 与存储能力更新，当前
 ### 🎬 云端视频、PDF 与媒体
 
 <p align="center">
-  <img src="assets/demo.png" alt="在 Obsidian 内播放云端视频和音频">
+  <img src="assets/media-3.0.webp" alt="Sync Vault 3.0 云端视频播放与时间戳视频笔记" width="860">
 </p>
 
 - 在笔记里直接播放云端视频和音频。
