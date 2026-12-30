@@ -8,8 +8,8 @@
   <a href="https://github.com/abcamus/obsidian-sync-vault-ce"><img src="https://img.shields.io/github/stars/abcamus/obsidian-sync-vault-ce?style=social" alt="GitHub Stars"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Source--available-lightgrey?style=flat-square" alt="License"></a>
   <a href="https://obsidian.md/plugins?id=sync-vault-ce"><img src="https://img.shields.io/badge/Obsidian-Plugin-purple?style=flat-square&logo=obsidian" alt="Obsidian Plugin"></a>
-  <a href="https://github.com/abcamus/obsidian-sync-vault-ce/releases"><img src="https://img.shields.io/github/v/release/abcamus/obsidian-sync-vault-ce?include_prereleases&style=flat-square" alt="Latest Release"></a>
-  <a href="https://github.com/abcamus/obsidian-sync-vault-ce/releases"><img src="https://img.shields.io/github/downloads/abcamus/obsidian-sync-vault-ce/total?style=flat-square" alt="Total Downloads"></a>
+  <a href="https://github.com/abcamus/obsidian-sync-vault-ce/releases?utm_source=github&utm_medium=readme&utm_campaign=release"><img src="https://img.shields.io/github/v/release/abcamus/obsidian-sync-vault-ce?include_prereleases&style=flat-square" alt="Latest Release"></a>
+  <a href="https://github.com/abcamus/obsidian-sync-vault-ce/releases?utm_source=github&utm_medium=readme&utm_campaign=release"><img src="https://img.shields.io/github/downloads/abcamus/obsidian-sync-vault-ce/total?style=flat-square" alt="Total Downloads"></a>
   <br>
   <a href="https://sync-vault.com/en/?utm_source=github&utm_medium=readme&utm_campaign=badge"><img src="https://img.shields.io/badge/Official%20Site-sync--vault.com-blue?style=flat-square" alt="Official Site"></a>
   <a href="https://discord.com/invite/J3JdQX7WTG"><img src="https://img.shields.io/badge/Discord-Join%20Community-7289DA?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a>
@@ -31,10 +31,60 @@
   &nbsp;·&nbsp;
   <a href="https://sync-vault.com/en/getting-started/?utm_source=github&utm_medium=readme&utm_campaign=docs">Docs</a>
   &nbsp;·&nbsp;
-  <a href="https://sync-vault.com/en/#pricing?utm_source=github&utm_medium=readme&utm_campaign=pricing">Pricing</a>
+  <a href="https://sync-vault.com/en/?utm_source=github&utm_medium=readme&utm_campaign=pricing#pricing">Pricing</a>
   &nbsp;·&nbsp;
   <a href="https://discord.com/invite/J3JdQX7WTG">Discord</a>
 </p>
+
+## 🚀 What's new in Sync Vault 3.0
+
+Sync Vault 3.0 is the biggest Navigator and storage update yet. The current 3.0.x patch also includes the 3.0.1 UI and mobile fixes.
+
+### 🧭 My Cloud Drive Navigator
+
+- The left sidebar now has a unified **My Cloud Drive** Navigator: cloud browsing, focused sync-folder view, and toolbar actions in one place.
+- Switch quickly between the cloud directory and the sync folder view.
+- New **Recent** and **Favorites** sections track recently opened files and folders. Right-click a file/folder to favorite or unfavorite it, and collapse states are persisted.
+- The cloud files section has a collapsible header showing the current drive name or a **Sync folder** badge.
+- The file tree uses native Obsidian `tree-item` styling, with native indentation, icons, hover states, and section-header alignment.
+- 3.0.1 fixes: list width overflow that clipped the scrollbar, scrollbar now appears while scrolling and hides when idle, and the mobile Navigator toolbar no longer collides with Obsidian's bottom navigation bar.
+
+<p align="center">
+  <img src="assets/navigator-3.0.webp" alt="Sync Vault 3.0 My Cloud Drive Navigator and Workbench" width="860">
+</p>
+
+### 🗄️ Generic S3 storage
+
+- Connect any S3-compatible service with a custom **Endpoint**, **Bucket**, **Region**, **Access Key ID**, **Secret Access Key**, and **path-style** option.
+- Works with MinIO, Cloudflare R2, and other S3-compatible object storage.
+- Supports SigV4 signing, bucket initialization, directory browsing, upload/download, presigned previews, search, rename, delete, and Auto Sync.
+
+<p align="center">
+  <img src="assets/s3-config-3.0.webp" alt="Sync Vault 3.0 Generic S3 configuration dialog" width="860">
+</p>
+
+### 🔄 In-app updates
+
+- Sync Vault checks for new versions asynchronously after launch, with a 24-hour cache.
+- **Settings → Sync Vault → Help & Support** has **Check for updates** and **Update now**.
+- Update now completes directly through the Obsidian community plugin marketplace and reloads the plugin — no external download page required.
+
+### 🛠️ Sync and media reliability
+
+- **WebDAV**: remote snapshots now include complete directory entries, fixing a false "directory deleted" detection that could permanently skip sync; added video, image, text, and PDF previews.
+- **Tencent COS**: fixed presigned URL and XML parsing, restoring COS video playback, directory browsing, and sync upload/download.
+- **Auto Sync**: unified status broadcasts from the sync executor, live icon/dot updates for event-triggered syncs, and fixes for adaptive interval NaN, missing skip failure reasons, and duplicate stale DELETE handling.
+- **In-place tree updates**: sync tree updates now patch affected rows in place instead of reloading the whole tree, avoiding flicker and scroll jumps.
+- **Video timestamps**: pending seeks are preserved across cover/loading states, the existing player tab is activated, and repeated timestamp clicks are handled.
+- **Annotations**: legacy timestamp link formats are supported, with automatic annotation cache rebuild.
+- **Video sidebar**: improved video sidebar and video note integration for annotations and timestamps.
+- **Cleanup**: removed the legacy restricted sync browser, old dashboard components, and dead file browser code; the log detail modal moved into the workbench.
+
+### Upgrade notes
+
+- The legacy restricted-mode sync browser has been removed. Use the sync folder view inside **My Cloud Drive** Navigator instead.
+- Old dashboard components have been removed; custom Workbench cards, layouts, and presets remain.
+- Old video annotation caches are rebuilt automatically once; no manual cleanup is required.
 
 ## Why Sync Vault?
 
@@ -58,17 +108,24 @@
 | P2P collaboration | — | ✅ |
 | Support | Community | Remote assistance |
 
-[Compare plans →](https://sync-vault.com/en/#pricing?utm_source=github&utm_medium=readme&utm_campaign=pricing)
+[Compare plans →](https://sync-vault.com/en/?utm_source=github&utm_medium=readme&utm_campaign=pricing#pricing)
 
 ## Install in 3 minutes
 
 1. In Obsidian, open **Settings → Community plugins → Browse**, search for **Sync Vault**, then **Install** and **Enable**.
 2. Click the ☁️ icon in the sidebar. The first-run guide opens automatically.
 3. Pick your cloud drive, authorize it, and start with **Auto** (14-day trial) or **Controlled** (on-demand).
+4. Later, use **Settings → Sync Vault → Help & Support → Check for updates** to update directly from the Obsidian community plugin marketplace.
 
 > **One sync tool per vault.** Don't run Sync Vault alongside Obsidian Sync, iCloud, or another sync plugin on the same vault. Keep an independent backup of important notes, as you would with any sync tool.
 
 ## What you can do
+
+### 🧭 My Cloud Drive Navigator
+
+- Left sidebar entry for the cloud drive: browse cloud folders, switch drives, and manage the sync-folder focused view.
+- **Recent** and **Favorites** sections: quickly jump back to files/folders, with persisted collapse state and right-click favorite actions.
+- Native Obsidian tree styling and a collapsible cloud files header with current drive name and sync-folder badge.
 
 ### 🔄 Multi-device sync
 
@@ -175,11 +232,11 @@ Distributed P2P collaboration over WebRTC, with CRDT merge. [Demo](https://githu
 
 ## Pricing
 
-- **Community:** free, including OneDrive, on-demand access, VFS, E2E encryption and a 14-day Auto Sync trial.
-- **Professional:** $4/month, or $2.7/month billed yearly, or $59 lifetime. Baidu/Quark, auto and live sync, conflict merge, full MCP, PDF reading and P2P.
+- **Community:** free, including OneDrive, Aliyun, Nutstore, InfiniCloud, Tencent COS, Cloudflare R2, WebDAV, S3, on-demand access, VFS, E2E encryption and a 14-day Auto Sync trial.
+- **Professional:** $4/month, or $2.7/month billed yearly, or $59 lifetime. Adds Baidu/Quark/115, auto and live sync, conflict merge, full MCP, online PDF reading and P2P collaboration.
 - **Lifetime:** $59 one-time.
 
-[See current pricing →](https://sync-vault.com/en/#pricing?utm_source=github&utm_medium=readme&utm_campaign=pricing)
+[See current pricing →](https://sync-vault.com/en/?utm_source=github&utm_medium=readme&utm_campaign=pricing#pricing)
 
 ## Community
 
